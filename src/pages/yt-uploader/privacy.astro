@@ -1,0 +1,53 @@
+---
+import DefaultLayout from "../../layouts/DefaultLayout.astro";
+---
+<DefaultLayout title="yt-uploader プライバシーポリシー | kisjam.com" description="yt-uploader（YouTube に動画を上げて予約する手元の道具）のプライバシーポリシー">
+	<div class="container-block">
+	<article class="block-single">
+		<div class="block-single__body" data-outline>
+			<div class="block-single__title">
+				<h1 class="title-h1">yt-uploader プライバシーポリシー</h1>
+			</div>
+			<div class="block-single__date">
+				<dl class="article-date">
+					<dt class="article-date__published">最終更新日</dt>
+					<dd class="article-date__date">2026-12-03</dd>
+				</dl>
+			</div>
+			<div class="block-single__content">
+				<div class="article-content">
+					<p>yt-uploader は、kisjam.com の開発者が自分の YouTube チャンネルに動画を上げ、公開を予約するために、自分の Mac で動かす道具です。開発者のほかに利用者はいません。</p>
+
+					<h2>1. YouTube API Services の利用</h2>
+					<p>yt-uploader は YouTube API Services を使います。yt-uploader を使うことで、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に同意したことになります。Google による情報の扱いは、<a href="https://policies.google.com/privacy">Google プライバシー ポリシー</a>に従います。</p>
+
+					<h2>2. 扱う情報</h2>
+					<ul>
+						<li>Google の OAuth 2.0 で許可されたトークン（<code>https://www.googleapis.com/auth/youtube.force-ssl</code> の範囲）</li>
+						<li>許可したチャンネルの ID・名前・ハンドル（上げる先が正しいかを確かめるため）</li>
+						<li>上げる動画のファイルと、題・概要欄・タグ・カテゴリ・公開の設定</li>
+						<li>上げた動画と、設定を写す元の動画の、公開の状態・予約の日時・処理の状態・地域の制限</li>
+					</ul>
+
+					<h2>3. 使い方・保存・共有</h2>
+					<ul>
+						<li>上の情報は、動画を上げる、公開を予約する、上げる先のチャンネルを確かめる、のためだけに使います</li>
+						<li>トークンは開発者の Mac のキーチェーンにだけ保存し、ほかの場所には保存しません</li>
+						<li>上げた回数を数えるため、時刻・チャンネル・動画 ID・結果だけを開発者の Mac に記録します。記録は 30 日で消します</li>
+						<li>情報を第三者に売ったり渡したりしません。送る先は Google（YouTube）だけです</li>
+					</ul>
+
+					<h2>4. 広告・Cookie</h2>
+					<p>yt-uploader は広告を出さず、Cookie などで利用者の端末に情報を保存しません。</p>
+
+					<h2>5. 許可の取り消し</h2>
+					<p><a href="https://security.google.com/settings/security/permissions">Google のセキュリティ設定のページ</a>から、いつでも yt-uploader の許可を取り消せます。取り消すと、yt-uploader はそのチャンネルに動画を上げられなくなります。開発者の Mac に保存したトークンと記録は、取り消しの連絡から 7 日以内に消します。</p>
+
+					<h2>6. 連絡先</h2>
+					<p>このポリシーについての問い合わせは hello@kisjam.com へ。</p>
+				</div>
+			</div>
+		</div>
+	</article>
+	</div>
+</DefaultLayout>
